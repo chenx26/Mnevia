@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mnevia — Your Personal Knowledge Twin</title>
+  <meta name="description" content="Mnevia remembers, organizes, and guides — so you never lose an idea again." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Mnevia</div>
+      <a class="nav-cta" href="#waitlist">Join Waitlist</a>
+    </nav>
+    <div class="hero-inner">
+      <h1>Your Personal Knowledge Twin</h1>
+      <p class="subhead">Mnevia remembers, organizes, and guides — so you never lose an idea again.</p>
+      <a class="cta" href="#waitlist">Join the Waitlist</a>
+    </div>
+    <div class="glow"></div>
+  </header>
+
+  <main>
+    <section class="problem">
+      <h2>Knowledge is scattered. Memory fades.</h2>
+      <p>We live in a world overflowing with documents, chats, and notes — but when we need them most, they’re hard to find. Important ideas slip away. Productivity stalls.</p>
+    </section>
+
+    <section class="features">
+      <h2>Meet your AI twin</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Always‑On Memory</h3>
+          <p>Your second brain that never forgets.</p>
+        </article>
+        <article class="card">
+          <h3>Smart Organization</h3>
+          <p>Knowledge mapped, linked, and searchable.</p>
+        </article>
+        <article class="card">
+          <h3>Personal Guidance</h3>
+          <p>Context‑aware advice when you need it most.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="waitlist" class="signup">
+      <h2>Be the first to meet your twin</h2>
+      <p>Join our early access waitlist and get product updates as we build.</p>
+      <!-- Replace the action with your email provider endpoint (e.g., ConvertKit/Mailchimp/Google Apps Script) -->
+      <form class="form" method="post" action="#" onsubmit="alert('Demo form only — connect a real email provider.'); return false;">
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit">Join the Waitlist</button>
+      </form>
+      <small class="privacy">We’ll never share your email. Unsubscribe anytime.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="y"></span> Mnevia LLC • Salt Lake City, UT</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

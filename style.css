@@ -1,0 +1,84 @@
+/* Mnevia — GitHub Pages landing styles */
+:root{
+  --bg:#0f0f10;
+  --panel:#15161b;
+  --ink:#f5f5f7;
+  --ink-dim:#cfcfd3;
+  --brand:#6c63ff;
+  --muted:#1e1f25;
+  --ring:rgba(108,99,255,.4);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 50% -10%, #1b1c24 0%, var(--bg) 60%);
+  color: var(--ink);
+  line-height:1.6;
+}
+
+.nav{
+  display:flex; align-items:center; justify-content:space-between;
+  max-width:1100px; margin:0 auto; padding:1rem 1.25rem;
+}
+.logo{font-weight:800; letter-spacing:.5px}
+.nav-cta{
+  color:var(--ink); text-decoration:none; border:1px solid #2a2b33; padding:.55rem .9rem; border-radius:.5rem;
+}
+.nav-cta:hover{border-color:var(--brand)}
+
+.hero{
+  position:relative; padding:3.5rem 1.25rem 4rem;
+}
+.hero-inner{
+  max-width:1100px; margin:0 auto; text-align:center; padding:2rem 0 1rem;
+}
+h1{font-size: clamp(2rem, 5vw, 3.5rem); line-height:1.12; margin:.5rem 0 1rem}
+.subhead{color:var(--ink-dim); font-size: clamp(1rem, 2.5vw, 1.25rem); margin:0 auto 1.75rem; max-width:720px}
+.cta{
+  display:inline-block; background:var(--brand); color:#fff; padding:.9rem 1.2rem; border-radius:.65rem; text-decoration:none; font-weight:600;
+  box-shadow:0 10px 30px var(--ring);
+}
+.cta:hover{transform:translateY(-1px)}
+
+.glow{
+  position:absolute; inset:0; pointer-events:none;
+  background: radial-gradient(600px 300px at 50% 0%, rgba(108,99,255,.25), transparent 60%);
+  filter: blur(20px);
+}
+
+section{padding:3.25rem 1.25rem}
+.problem, .features, .signup{max-width:1100px; margin:0 auto; text-align:center}
+.problem p{color:var(--ink-dim)}
+
+.features .grid{
+  display:grid; gap:1.5rem; margin-top:2rem;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+}
+@media (max-width: 900px){ .features .grid{grid-template-columns:1fr} }
+
+.card{
+  background:var(--panel); border:1px solid #22232a; border-radius:1rem; padding:1.5rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.card h3{margin-top:0}
+.card p{color:var(--ink-dim)}
+
+.signup{
+  background: linear-gradient(180deg, rgba(108,99,255,.08), rgba(108,99,255,0) 60%);
+  border-top:1px solid #1b1c24;
+}
+.form{display:flex; gap:.6rem; justify-content:center; margin:1rem auto 0; flex-wrap:wrap}
+.form input[type=email]{
+  width:min(420px, 90%); padding:.85rem 1rem; border-radius:.6rem; border:1px solid #2b2c33; background:#0f0f12; color:var(--ink);
+}
+.form input[type=email]:focus{outline:none; border-color:var(--brand); box-shadow:0 0 0 4px var(--ring)}
+.form button{
+  padding:.9rem 1.1rem; border:none; border-radius:.6rem; background:var(--brand); color:#fff; font-weight:600; cursor:pointer
+}
+.privacy{display:block; color:var(--ink-dim); margin-top:.75rem}
+
+.footer{
+  border-top:1px solid #1b1c24; padding:2rem 1.25rem; text-align:center; color:var(--ink-dim)
+}
